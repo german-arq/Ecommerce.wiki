@@ -1,4 +1,4 @@
-# CURSOS
+## CURSOS
 * ID: int PK (autoincremental / unico)
 * NOMBRE: str
 * ID_CATEGORIA: FK(CATEGORIAS)
@@ -8,23 +8,23 @@
 ***
 
 
-# CATEGORIAS
+## CATEGORIAS
 
 
 
 
 
 ***
-# INSTRUCTORES
+## INSTRUCTORES
 
 
 
 
-# ALUMNOS
+## ALUMNOS
 
 
 
 ***
 
-# FACTURAS
+## FACTURAS
 
