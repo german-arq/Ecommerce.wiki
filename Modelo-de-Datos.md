@@ -1,5 +1,5 @@
 # CURSOS
-* ID: int (autoincremental / unico)
+* ID: int PK (autoincremental / unico)
 * NOMBRE: str
 * ID_CATEGORIA: FK(CATEGORIAS)
 * PRECIO:  float
